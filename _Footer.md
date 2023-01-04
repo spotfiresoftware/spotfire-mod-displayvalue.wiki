@@ -1,0 +1,1 @@
+Copyright (c) 2022 TIBCO Software Inc. All Rights Reserved.
