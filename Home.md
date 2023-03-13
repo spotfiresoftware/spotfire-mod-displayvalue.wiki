@@ -1,5 +1,7 @@
 This Mod for TIBCO Spotfire® can be used to display a single calculated value sized to fill the whole visualization area.
 
+<img src="assets/displayvalue.png" width="60%"/>
+
 # Installation
 
 ## Opening the visualization in TIBCO Spotfire® Analyst
