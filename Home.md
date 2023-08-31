@@ -7,7 +7,7 @@ This Mod for Spotfire® can be used to display a single calculated value sized t
 1. From this repository [Releases section](https://github.com/spotfiresoftware/spotfire-mod-displayvalue/releases), locate and download the .mod file.
 2. Drag the .mod file into an analysis in Spotfire® Analyst.
 
-For information on how to use and share visualizations mods, [read the TIBCO Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
+For information on how to use and share visualizations mods, [read the Spotfire® documentation](https://docs.tibco.com/pub/sfire-analyst/latest/doc/html/en-US/TIB_sfire-analyst_UsersGuide/modvis/modvis_what_is_a_visualization_mod_.htm).
 
 ## Running the project in Spotfire®
 
